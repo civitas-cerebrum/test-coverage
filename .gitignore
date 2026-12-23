@@ -4,5 +4,7 @@
 /test-results
 *.txt
 /.idea
-/.claude
+/.claude/*
+!/.claude/settings.json
+!/.claude/hooks/
 /docs

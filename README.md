@@ -184,6 +184,10 @@ Common causes:
 
 ---
 
+## Contributing
+
+With Claude Code, a contributor-only hook (`.claude/hooks/release-guard.mjs`) asks before anything is released. It only loads when Claude Code is started in the repository's root folder, not in a subfolder.
+
 ## License
 
 MIT © [Umut Ay Bora](https://github.com/civitas-cerebrum)

@@ -8,6 +8,7 @@
     "test-coverage": "dist/cli.js"
   },
   "scripts": {
+    "test:hooks": "node --test .claude/hooks/release-guard.test.mjs",
     "clean": "rm -rf dist",
     "build": "tsc && node scripts/fix-shebang.js",
     "postbuild": "chmod +x dist/cli.js",
